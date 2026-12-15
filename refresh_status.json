@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
   "status": "success",
-  "generated_at": "2026-12-15T08:53:23+00:00",
+  "generated_at": "2026-12-15T09:25:41+00:00",
   "planning_year": 2026,
-  "source_commit": "43bacc2ba68271bb686705dfaff774dbb883fc2e",
+  "source_commit": "0b228abd1a0e5366b998f318cb9cee134461669b",
   "workflow": "RMS Dashboard — Build & Deploy",
-  "workflow_run_id": "49500696801",
+  "workflow_run_id": "49506179798",
   "workflow_run_attempt": "1"
 }
